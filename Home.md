@@ -1,9 +1,14 @@
 Welcome to the WeixinFirstDemo wiki!
 该demo的使用方法如下：
+
 1、用vs2015打开；
+
 2、修改webconfig中的微信公众号配置；
+
 3、ngrok反向代理；
+
 4、在微信测试号中配置；
+
 5、在微信测试号中测试。
 
 
