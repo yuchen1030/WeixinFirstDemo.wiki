@@ -1,4 +1,5 @@
 Welcome to the WeixinFirstDemo wiki!
+
 该demo的使用方法如下：
 
 1、用vs2015打开；
@@ -14,6 +15,7 @@ Welcome to the WeixinFirstDemo wiki!
 
 本最简demo使用了盛派微信的SDK，感谢盛派微信团队贡献了这个最优秀的微信开发SDK，其地址为 https://github.com/JeffreySu/WeiXinMPSDK 。
 ngrok的使用方法参见 《微信公众平台开发入门(C#.NET).ppt》中的介绍。
+
 祝学习愉快~~~
 
 附注：微信开发过程
