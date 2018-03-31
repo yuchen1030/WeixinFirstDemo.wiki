@@ -14,6 +14,7 @@ Welcome to the WeixinFirstDemo wiki!
 
 
 本最简demo使用了盛派微信的SDK，感谢盛派微信团队贡献了这个最优秀的微信开发SDK，其地址为 https://github.com/JeffreySu/WeiXinMPSDK 。
+
 ngrok的使用方法参见 《微信公众平台开发入门(C#.NET).ppt》中的介绍。
 
 祝学习愉快~~~
@@ -21,9 +22,15 @@ ngrok的使用方法参见 《微信公众平台开发入门(C#.NET).ppt》中�
 附注：微信开发过程
 
 1、创建项目（ASP.NET MVC项目）；
+
 2、处理上下文（MessageContext）；
+
 3、创建MessageHandler类；
+
 4、创建Controller及Action；
+
 5、微信后台配置；
+
 6、完成配置；
+
 7、后续开发。
